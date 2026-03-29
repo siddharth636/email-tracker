@@ -1,0 +1,33 @@
+{
+  "name": "founder-inbox-system",
+  "version": "1.0.0",
+  "description": "AI-powered co-founder intelligence layer — Gmail → Classify → Alert → Report",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "watch": "ts-node-dev --respawn --transpile-only src/index.ts"
+  },
+  "dependencies": {
+    "@google-cloud/local-auth": "^3.0.1",
+    "googleapis": "^144.0.0",
+    "openai": "^4.47.1",
+    "twilio": "^5.2.2",
+    "google-spreadsheet": "^4.1.2",
+    "google-auth-library": "^9.11.0",
+    "node-cron": "^3.0.3",
+    "dotenv": "^16.4.5",
+    "axios": "^1.7.2",
+    "date-fns": "^3.6.0",
+    "zod": "^3.23.8",
+    "winston": "^3.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.2",
+    "@types/node-cron": "^3.0.11",
+    "typescript": "^5.4.5",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0"
+  }
+}
